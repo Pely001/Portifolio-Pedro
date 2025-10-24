@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --font-principal: 'Montserrat', sans-serif;
+    --font-secundaria: 'Krona One', sans-serif;
+    --color-principal: #f15d49;
+    --color-secundaria: #ffffff;};
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    /* Define a base para a unidade rem. 1rem = 10px */
+    font-size: 62.5%;
+}
+
+body{
+    box-sizing: border-box;
+    background-color: #000000;
+}
+
+.menu {
+    margin: 4.3rem 0 0 10rem;
+}
+
+.menu-buttons {
+    display: flex;
+    gap: 6rem;
+}   
+
+.menu-buttons-buttons{
+    color: var(--color-principal);
+    text-decoration: none;
+    font-family: var(--font-principal);
+    font-size: 4rem;
+    font-weight: bold;
+
+}
+.menu-buttons-buttons:hover{
+    color: #fff;
+    transition: color 0.3s;
+}
+.menu-buttons-buttons:active{
+    color: var(--color-principal);
+    transition: color 0.3s;
+}
+
+.h1{
+    max-width: 60rem; /* Usar max-width para permitir que o texto quebre em telas menores */
+    font-family: var(--font-secundaria);
+    font-size: 3.6rem;
+    color: var(--color-secundaria);
+    font-weight: bold;
+
+}
+.h4{
+    max-width: 60rem; /* Usar max-width para permitir que o texto quebre */
+    font-family: var(--font-principal);
+    font-size: 2.4rem;
+    color: var(--color-secundaria);
+    font-weight: lighter;
+}
+
+.container{
+    margin: 12rem 0 0 15.7rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 6rem;
+    width: auto;
+    height: auto;
+}
+
+.container-section{
+    display: flex;
+    flex-direction: column;
+    gap: 3.2rem;
+}
+
+.container-text{
+    display: flex;
+    flex-direction: column;
+    gap: 3.2rem;
+}
+
+.img{
+    width: 400px;
+    height: auto; /* Altura automática para manter a proporção */
+    border-radius: 200px;
+}
+
+button{
+    padding: 1rem 2rem;
+    background-color: var(--color-principal);
+    color: #fff;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+
+.botao-link {
+    display: inline-block;
+    width: 30rem;
+    padding: 2rem 0;
+    background-color: var(--color-principal);
+    color: #000;
+    border-radius: 2rem;
+    text-align: center;
+    text-decoration: none;
+    font-size: 2.8rem;
+    font-family: var(--font-principal);
+    font-weight: bold;
+    margin: 2rem 4rem 0 0;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+.botao-link:hover {
+    background-color: #fff;
+    color: var(--color-principal);
+}
+
+.img{
+    border-radius: 20rem;
+}
+
+/* Media Query para responsividade */
+@media (max-width: 1200px) {
+    .menu {
+        margin: 0; /* Remove a margem fixa */
+        padding: 10% 0; /* Adiciona preenchimento para centralizar */
+    }
+
+    .menu-buttons {
+        justify-content: center; /* Centraliza os botões do menu */
+    }
+
+    .container {
+        flex-direction: column-reverse; /* Empilha a imagem sobre o texto */
+        margin: 0 5%; /* Ajusta a margem para telas menores */
+        gap: 5rem;
+    }
+
+    .container-text {
+        width: auto; /* Permite que o texto ocupe a largura disponível */
+        align-items: center; /* Centraliza os itens de texto */
+    }
+
+    .h1, .h4 {
+        width: auto; /* Remove a largura fixa dos textos */
+    }
+
+    .botao-link {
+        margin: 2rem 0 0 0; /* Remove margens laterais dos botões */
+    }
+
+    .img {
+        width: 80%; /* Ajusta a largura da imagem para 80% do container */
+        height: auto; /* Garante que a altura seja proporcional */
+    }
+}
+
+@media (max-width: 480px) {
+    .h1 {
+        font-size: 2.8rem; /* Diminui a fonte do título principal em telas muito pequenas */
+    }
+    .menu-buttons-buttons {
+        font-size: 3.2rem; /* Diminui a fonte do menu */
+    }
+}
